@@ -1,0 +1,5 @@
+{
+  "name": "FitPark Pro",
+  "description": "A comprehensive mobile-first application for managing gym and parking memberships, featuring digital gate access control, payment processing, and an AI-powered support assistant.",
+  "requestFramePermissions": []
+}
